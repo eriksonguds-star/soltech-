@@ -1,0 +1,7 @@
+{
+  "name": "SolTech Industries",
+  "description": "Enterprise clean energy technology landing page with interactive AI voice agent for industrial solar, microgrid intelligence, and automated energy solutions.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
